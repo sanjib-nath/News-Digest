@@ -7,6 +7,8 @@ def get_news(url, source_name, category, news_window_hours = 24):
     """Return a list of json of all news form a source"""
 
     feed = feedparser.parse(url)
+    if feed.bozo:
+        raise feed.bozo_exception
 
     cutoff = datetime.now(timezone.utc) - timedelta(hours=news_window_hours)
     news = []
@@ -29,4 +31,3 @@ def get_news(url, source_name, category, news_window_hours = 24):
 
     return news
 
-get_news()
