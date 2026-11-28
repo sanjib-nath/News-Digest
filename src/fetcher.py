@@ -3,11 +3,10 @@ from datetime import datetime, timedelta, timezone
 
 from utlis import html_cleaner
 
-def get_news(url, category, news_window_hours = 24):
+def get_news(url, source_name, category, news_window_hours = 24):
     """Return a list of json of all news form a source"""
 
     feed = feedparser.parse(url)
-    source_name = feed['feed']['title']
 
     cutoff = datetime.now(timezone.utc) - timedelta(hours=news_window_hours)
     news = []
@@ -29,3 +28,5 @@ def get_news(url, category, news_window_hours = 24):
             news.append(json)
 
     return news
+
+get_news()
