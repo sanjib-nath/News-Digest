@@ -1,14 +1,12 @@
-category, link
-International, https://www.theguardian.com/international/rss
-India, https://www.thehindu.com/news/national/
-Assam, https://assamtribune.com/feed
-Science, https://www.thehindu.com/sci-tech/science/
-Science, https://www.sciencedaily.com/rss/top/science.xml
-Science, https://www.nature.com/nature.rss
-Science, https://www.nasa.gov/news-release/feed/
-Tech, https://www.sciencedaily.com/rss/top/technology.xml
-Tech, https://openai.com/news/rss.xml
-Tech, https://deepmind.google/blog/rss.xml
-Tech, https://feeds.arstechnica.com/arstechnica/index
-Anime, https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us
-Game, https://feeds.feedburner.com/ign/games-all
+category,source,link
+International,The Guardian,https://www.theguardian.com/international/rss
+India,The Hindu,https://www.thehindu.com/news/national/feeder/default.rss
+Assam & Northeast,The Sentinel,https://www.sentinelassam.com/stories.rss
+Science,Science Daily,https://www.sciencedaily.com/rss/top/science.xml
+Science,Nature,https://www.nature.com/nature.rss
+Science,NASA,https://www.nasa.gov/news-release/feed/
+Tech,Science Daily,https://www.sciencedaily.com/rss/top/technology.xml
+Tech,OpenAI,https://openai.com/news/rss.xml
+Tech,Google Deepmind,https://deepmind.google/blog/rss.xml
+Tech,Ars Technica,https://feeds.arstechnica.com/arstechnica/index
+Anime,Anime News Network,https://www.animenewsnetwork.com/all/rss.xml?ann-edition=us
