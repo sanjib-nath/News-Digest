@@ -15,10 +15,10 @@ client = genai.Client(
         api_key=os.environ.get("GEMINI_API_KEY"),
     )
 
-def summarise():
+def summarise(data):
     response = client.models.generate_content(
         model= AI_MODEL,
-        contents=INPUT_FILE.read_text(encoding="utf-8"),
+        contents=json.dumps(data, ensure_ascii=False),
         config=types.GenerateContentConfig(
             system_instruction=PROMPT_FILE.read_text(encoding="utf-8"),
             response_mime_type="application/json",

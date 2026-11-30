@@ -16,8 +16,10 @@ def get_news(url, source_name, category, news_window_hours = NEWS_WINDOW_HOURS):
 
     for entry in feed.entries:
         pub_time = entry.get("published_parsed") or entry.get("updated_parsed")
-        if pub_time:
-            pub_datetime = datetime(*pub_time[:6], tzinfo=timezone.utc)
+        if not pub_time:
+            continue
+
+        pub_datetime = datetime(*pub_time[:6], tzinfo=timezone.utc)
 
         if pub_datetime >= cutoff:
             json = {
