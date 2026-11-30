@@ -2,12 +2,10 @@ import json
 import os
 from pathlib import Path
 
-from dotenv import load_dotenv
-
 from google import genai
 from google.genai import types
 
-load_dotenv()
+from config import *
 
 BASE_DIR = Path(__file__).resolve().parents[1]
 PROMPT_FILE = BASE_DIR / "data" / "prompt.md"
@@ -19,13 +17,13 @@ client = genai.Client(
 
 def summarise():
     response = client.models.generate_content(
-        model="gemini-3.1-flash-lite",
+        model= AI_MODEL,
         contents=INPUT_FILE.read_text(encoding="utf-8"),
         config=types.GenerateContentConfig(
             system_instruction=PROMPT_FILE.read_text(encoding="utf-8"),
             response_mime_type="application/json",
             max_output_tokens=65536,
-            thinking_config=types.ThinkingConfig(thinking_level="HIGH"), #type: ignore
+            thinking_config=types.ThinkingConfig(thinking_level= THINKING_LEVEL), #type: ignore
             tools=[
                 types.Tool(url_context=types.UrlContext()),
             ],

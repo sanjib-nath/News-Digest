@@ -2,8 +2,9 @@ import feedparser
 from datetime import datetime, timedelta, timezone
 
 from utlis import html_cleaner
+from config import *
 
-def get_news(url, source_name, category, news_window_hours = 24):
+def get_news(url, source_name, category, news_window_hours = NEWS_WINDOW_HOURS):
     """Return a list of json of all news form a source"""
 
     feed = feedparser.parse(url)
