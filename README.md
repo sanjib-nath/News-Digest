@@ -47,14 +47,9 @@ News-Digest/
 ```bash
 git clone https://github.com/sanjib-nath/News-Digest.git
 cd News-Digest
-
 python -m venv myenv
-# Windows:
 myenv\Scripts\activate
-# Mac / Linux:
-source myenv/bin/activate
-
-pip install feedparser python-dotenv beautifulsoup4 markdown google-genai
+python3 -m pip install -r requirements.txt
 ```
 ### Run it
 
