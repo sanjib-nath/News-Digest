@@ -21,8 +21,3 @@ SENDER_MAIL_PASSWORD = os.environ.get("SENDER_MAIL_PASSWORD")
 BASE_DIR = Path(__file__).resolve().parents[1]
 SOURCE_FILE = os.path.join(BASE_DIR, "data", "sources.csv")
 OUTPUT_FOLDER = os.path.join(BASE_DIR, 'output')
-
-RAW_NEWS_OUTPUT_FILE = os.path.join(OUTPUT_FOLDER,'raw_news.json')
-SUMMIRSE_NEWS_OUTPUT_FILE = os.path.join(OUTPUT_FOLDER,'summrise_news.json')
-MARKDOWN_NEWS_OUTPUT_FILE = os.path.join(OUTPUT_FOLDER,'markdown_news.md')
-HTML_NEWS_OUTPUT_FILE = os.path.join(OUTPUT_FOLDER,'html_news.html')
